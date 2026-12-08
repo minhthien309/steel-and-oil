@@ -74,7 +74,7 @@ The source code is **not public yet**. If the community response is positive, I 
 
 All feedback is welcome: gameplay, balance, bugs, and anything that feels off.
 
-- Forum thread: *(link)*
+- Forum thread: *https://wildfiregames.com/forum/topic/170405-mod-steel-oil-%E2%80%94-wwii-era-total-conversion-no-infantry-armour-warships-aircraft-%E2%80%94-v005-for-0-ad-028/*
 
 ## Credits
 
