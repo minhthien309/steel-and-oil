@@ -1,0 +1,78 @@
+Steel & Oil - credits for third-party assets
+
+Light, medium and heavy tank models and textures:
+  "WW2 RTS & SLG Generic Tank Pack" (Generic Tank Line - Color v2) by Winyunq
+  https://www.fab.com/listings/302a3eca-9297-4cc1-9602-782b70cd6443
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: split into hull / turret / tracks meshes, rescaled (widened up to 1.3x) and reoriented,
+  light tank gun shortened, team colour added to the texture alpha channel,
+  converted to Collada.
+
+Self-propelled artillery, half-track, AA half-track, cargo truck, fuel truck,
+repair vehicle, bulldozer and scout car models and textures, and the guns of the
+flak battery and bunker:
+  "WW2 RTS & SLG Battlefield Vehicle Pack" by Winyunq
+  https://www.fab.com/listings/505ee7d9-19fd-4d1f-b8e7-e5a25f857186
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: split into hull / turret / tracks meshes, rescaled (widened up to 1.3x) and reoriented,
+  team colour added to the texture alpha channel, converted to Collada.
+  Cargo / fuel truck: built from the rocket truck (launcher removed; cargo bed,
+  gold load or fuel tank added). Repair vehicle: from the APC (gun removed,
+  crane and tool boxes added). Bulldozer: from the light self-propelled gun
+  (gun removed, dozer blade added, repainted construction yellow). Jeep: from the armored car (turret removed).
+  Flak battery / bunker guns: from the towed anti-tank gun "at_3" (split into a
+  fixed carriage and a turning gun; flak: shield and wheels removed, barrel
+  lengthened and raised, two more trail legs, pedestal and traverse ring added).
+  Added parts are textured with pieces of the pack's own texture.
+
+Destroyer, battle cruiser, battleship, aircraft carrier, submarine, transport
+ship, oil tanker and repair vessel models and textures:
+  "WW2 RTS & SLG Naval Fleet Pack" by Winyunq
+  https://www.fab.com/listings/e5c0cbd6-06a5-4b36-b2c8-1e9263c97e15
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: main gun turrets split into separate rotating meshes, rescaled and
+  reoriented, hull widened, hull cut in two halves for the sinking wreck, team
+  colour added to the texture alpha channel, converted to Collada. Submarine:
+  lowered copy for the dived state. Oil tanker and repair vessel: built from the
+  landing transport (cargo removed; fuel tanks or a workshop and tool crates
+  added, textured with pieces of the pack's own texture). Aircraft carrier:
+  widened and raised to fit the game's aircraft, parked aircraft removed, two
+  new elevator wells cut into the deck, elevator platform rebuilt.
+  The ships lying on the shipyard slipway (under construction or repair) are
+  these same ship models.
+
+The creator (Winyunq) does not endorse this mod.
+
+0 A.D. and the Pyrogenesis engine by Wildfire Games (https://play0ad.com).
+
+Aircraft models and textures (fighter, long-range fighter, recon aircraft,
+bomber, long-range bomber, flying fortress, carrier fighter, carrier bomber),
+and the torpedo and bomb projectiles (taken from the torpedo bomber and dive
+bomber models):
+  "WW2 RTS & SLG Aircraft Pack" by Winyunq
+  https://www.fab.com/sellers/Winyunq
+  License: Creative Commons Attribution 4.0 (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: rescaled to the game's aircraft sizes and reoriented, propellers
+  separated into spinning parts, folded-wing copies for carrier aircraft,
+  airframe cut in two halves for the crash wreck, team colour added to the
+  texture alpha channel, converted to Collada.
+
+Building models and textures (headquarters: three variants; factory, steel
+mill, house, oil refinery, shipyard, airport hangar and control tower), and the
+building texture atlas reused for the oil rig, gold mine, radar, coastal battery,
+airport surfaces, refinery shore works and the shipyard slipway:
+  "WW2 RTS & SLG Production Buildings Pack" by Winyunq
+  https://www.fab.com/sellers/Winyunq
+  License: Creative Commons Attribution 4.0 (CC BY 4.0)
+  https://creativecommons.org/licenses/by/4.0/
+  Changes: rescaled and reoriented, faction emblem added, team colour added to
+  the texture alpha channel, converted to Collada; oil rig and gold mine are
+  new models built for this mod using the pack's texture atlas (gold ore and
+  rock swatches painted into unused atlas space); radar, coastal battery,
+  airport surfaces, refinery shore works and the shipyard slipway are likewise new
+  models on that atlas; factory doors re-rigged as an animated prop; airport
+  hangar and tower cut from the pack's airfield and refitted to the mod layout.
