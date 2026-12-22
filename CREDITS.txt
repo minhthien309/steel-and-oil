@@ -46,6 +46,15 @@ ship, oil tanker and repair vessel models and textures:
 
 The creator (Winyunq) does not endorse this mod.
 
+Sound effects (tank, ship and machine guns, bomb whistle, explosions,
+underwater explosions, the depth charge splash, building selection sounds,
+the HQ sound and the radar "air detected" alert):
+  From Pixabay (https://pixabay.com), Pixabay Content License
+  https://pixabay.com/service/license-summary/
+  Changes: trimmed, faded, filtered / pitched down (underwater explosion),
+  converted to mono Ogg Vorbis and combined into the
+  game's sound groups (the original files are not distributed with the mod).
+
 0 A.D. and the Pyrogenesis engine by Wildfire Games (https://play0ad.com).
 
 Aircraft models and textures (fighter, long-range fighter, recon aircraft,
